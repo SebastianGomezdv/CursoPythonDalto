@@ -34,3 +34,10 @@ else:
     print("El bucle termino")
     
 #todo lo anterior funciona exactamente igual para las tuplas y conjuntos
+
+
+while True:
+    print("Este bucle es infinito...")
+    entrada = input("Escribe salir para terminar el bucle")
+    if entrada == "salir":
+        break
